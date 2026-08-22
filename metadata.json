@@ -1,0 +1,6 @@
+{
+  "name": "5-Agent Parallel Swarm",
+  "description": "Autonomous multi-agent intelligence swarm featuring conditional routing, parallel sub-workers, tool fallback recovery, conflicting-evidence reconciliation, self-evaluation, autonomous replanning, state checkpointing, deadlock guards, persistent memory, and live adversarial demonstration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
